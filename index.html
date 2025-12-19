@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра 15: AI Бот</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Гра "15" з AI-ботом</h1>
+        
+        <div class="info-panel">
+            <div id="message">Натисніть "Перемішати", щоб почати</div>
+            <div class="stats">Кроків: <span id="step-count">0</span></div>
+        </div>
+
+        <div id="board"></div>
+
+        <div class="controls">
+            <button id="shuffle-btn">Перемішати</button>
+            <button id="solve-btn" class="primary">Старт бота</button>
+            <button id="stop-btn" class="danger" disabled>Зупинити</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

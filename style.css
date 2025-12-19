@@ -1,0 +1,113 @@
+/* Базові налаштування */
+body {
+    background-color: #1a1a2e;
+    color: #ffffff;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    text-align: center;
+    background: #16213e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 { margin-bottom: 10px; font-size: 24px; color: #4ecca3; }
+
+/* Інформаційна панель */
+.info-panel {
+    margin-bottom: 20px;
+    min-height: 60px;
+}
+
+#message {
+    font-weight: bold;
+    color: #e94560;
+    margin-bottom: 5px;
+}
+
+.stats {
+    font-size: 18px;
+    color: #4ecca3;
+}
+
+/* Сітка поля */
+#board {
+    display: grid;
+    grid-template-columns: repeat(4, 70px); /* 4 колонки по 70px */
+    grid-template-rows: repeat(4, 70px);    /* 4 рядки по 70px */
+    gap: 10px;
+    background-color: #0f3460;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0 auto 20px auto;
+    width: fit-content;
+}
+
+/* Стиль плитки */
+.tile {
+    width: 70px;
+    height: 70px;
+    background-color: #4ecca3;
+    color: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 5px;
+    user-select: none;
+    transition: background 0.2s, transform 0.1s;
+}
+
+/* Порожня клітинка */
+.tile.empty {
+    background-color: #16213e;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+}
+
+/* Кнопки */
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background-color: #533483;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+/* Спеціальні кольори кнопок */
+button.primary { background-color: #4ecca3; color: #1a1a2e; }
+button.danger { background-color: #e94560; }
+
+/* Стан відключеної кнопки */
+button:disabled {
+    background-color: #555 !important;
+    color: #888 !important;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
